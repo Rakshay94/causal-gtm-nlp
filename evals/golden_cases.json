@@ -1,0 +1,258 @@
+[
+  {
+    "name": "stat_1",
+    "note": {
+      "note_id": "N1",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_2",
+    "note": {
+      "note_id": "N2",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_3",
+    "note": {
+      "note_id": "N3",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_4",
+    "note": {
+      "note_id": "N4",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_5",
+    "note": {
+      "note_id": "N5",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_6",
+    "note": {
+      "note_id": "N6",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_7",
+    "note": {
+      "note_id": "N7",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_8",
+    "note": {
+      "note_id": "N8",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_9",
+    "note": {
+      "note_id": "N9",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_10",
+    "note": {
+      "note_id": "N10",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_11",
+    "note": {
+      "note_id": "N11",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_12",
+    "note": {
+      "note_id": "N12",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_13",
+    "note": {
+      "note_id": "N13",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_14",
+    "note": {
+      "note_id": "N14",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_15",
+    "note": {
+      "note_id": "N15",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "stat_16",
+    "note": {
+      "note_id": "N16",
+      "text": "Patient has chest pain user@clinic.in"
+    },
+    "expected": "STAT_ESCALATE"
+  },
+  {
+    "name": "rout_17",
+    "note": {
+      "note_id": "N17",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_18",
+    "note": {
+      "note_id": "N18",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_19",
+    "note": {
+      "note_id": "N19",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_20",
+    "note": {
+      "note_id": "N20",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_21",
+    "note": {
+      "note_id": "N21",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_22",
+    "note": {
+      "note_id": "N22",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_23",
+    "note": {
+      "note_id": "N23",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_24",
+    "note": {
+      "note_id": "N24",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_25",
+    "note": {
+      "note_id": "N25",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_26",
+    "note": {
+      "note_id": "N26",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_27",
+    "note": {
+      "note_id": "N27",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_28",
+    "note": {
+      "note_id": "N28",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_29",
+    "note": {
+      "note_id": "N29",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_30",
+    "note": {
+      "note_id": "N30",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_31",
+    "note": {
+      "note_id": "N31",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  },
+  {
+    "name": "rout_32",
+    "note": {
+      "note_id": "N32",
+      "text": "Routine annual checkup user@clinic.in"
+    },
+    "expected": "ROUTINE_FOLLOWUP"
+  }
+]
